@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Order | Tulipss</title>
+<meta name="description" content="Order from Tulipss: buy through our online store or send an enquiry on WhatsApp, including bulk orders.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="images/logo.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <div class="container nav">
+    <a href="index.html" class="brand" aria-label="Tulipss home"><img src="images/logo.png" alt="Tulipss, tastefully yours"></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false">&#9776;</button>
+    <ul id="menu">
+      <li><a class="link" href="index.html">Home</a></li>
+      <li><a class="link" href="collections.html">Collections</a></li>
+      <li><a class="link" href="about.html">About</a></li>
+      <li><a class="link" href="contact.html">Contact</a></li>
+      <li><a class="link active" href="order.html">Order</a></li>
+      <li><a class="btn" href="order.html">Shop Now</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+<div class="page-head">
+  <div class="container">
+    <span class="eyebrow">Order &amp; payment</span>
+    <h1 class="section-title">Place your order</h1>
+    <p class="lead">Buy securely through our online store, or send us an enquiry, which is ideal for bulk orders.</p>
+  </div>
+</div>
+
+<section>
+  <div class="container order-wrap">
+    <div>
+      <h2 class="section-title" style="font-size:1.8rem">Send an enquiry</h2>
+      <form id="orderForm" novalidate>
+        <div><label for="name">Your name</label><input id="name" name="name" type="text" placeholder="e.g. Priya Sharma" required><div class="err" id="nameErr"></div></div>
+        <div><label for="phone">Phone number</label><input id="phone" name="phone" type="tel" placeholder="e.g. 98765 43210" required><div class="err" id="phoneErr"></div></div>
+        <div><label for="collection">Collection</label>
+          <select id="collection" name="collection">
+            <option>Vines in Cotton</option><option>Royal Embellished</option><option>Petite Point Embroidery</option>
+            <option>The Nawabi Edit</option><option>South Cotton Embroidered</option><option>Bristol Florals</option>
+            <option>Petals Ruffled</option><option>Waffled Florals</option><option>Rustic Weave</option>
+            <option>Crisp Comfort</option><option>Imported Cottons</option><option>The Patchwork Edit</option>
+            <option>Bow and Beyond</option><option>Bed in a Bag</option><option>Table Tales</option><option>The Cushion Edits</option>
+          </select></div>
+        <div><label for="qty">Quantity</label><input id="qty" name="qty" type="number" min="1" value="1"></div>
+        <div><label for="note">Message (optional)</label><textarea id="note" name="note" rows="3" placeholder="Size, colour preference, bulk requirement..."></textarea></div>
+        <button class="btn" type="submit">Send enquiry on WhatsApp</button>
+        <p class="note">This opens WhatsApp with your details filled in, so you can send them to Tulipss.</p>
+      </form>
+    </div>
+
+    <aside class="panel">
+      <h3>Buy online</h3>
+      <p>Browse the full catalogue and pay securely on our Shopdeck store.</p>
+      <!-- TODO: replace "#" with the real Shopdeck store link once the owner shares it -->
+      <p style="margin:18px 0"><a class="btn" href="#" id="shopdeckLink">Go to Shopdeck store</a></p>
+      <p class="note">Store link coming soon.</p>
+      <hr style="border:0;border-top:1px solid var(--line);margin:22px 0">
+      <h3>Contact us</h3>
+      <ul>
+        <li>&#128222; <a href="tel:+919632725242">+91 96327 25242</a></li>
+        <li>&#9993; <a href="mailto:tulipss.sk@gmail.com">tulipss.sk@gmail.com</a></li>
+        <li>&#128205; 425/15, Ground floor, Ramamurthi Nagar, Gurumurthy Reddy Layout, Bengaluru 560016</li>
+      </ul>
+    </aside>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="container foot">
+    <div><h4>Tulipss</h4><p>Premium bed linen and embroidered bedspreads. Tastefully yours.</p></div>
+    <div><h4>Explore</h4><a href="index.html">Home</a><a href="collections.html">Collections</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="order.html">Order</a></div>
+    <div><h4>Contact</h4>
+      <p>425/15, Ground floor, Ramamurthi Nagar, Bengaluru, Karnataka 560016</p>
+      <a href="tel:+919632725242">+91 96327 25242</a>
+      <a href="mailto:tulipss.sk@gmail.com">tulipss.sk@gmail.com</a>
+      <a href="https://www.instagram.com/tulipssliving" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.facebook.com/profile.php?id=61595710382173" target="_blank" rel="noopener">Facebook</a>
+    </div>
+  </div>
+  <div class="container copy">&copy; 2026 Tulipss. Student project website, built with the owner's permission.</div>
+</footer>
+<script src="js/script.js"></script>
+</body>
+</html>
